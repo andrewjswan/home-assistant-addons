@@ -135,7 +135,7 @@ For a general repository issue or app ideas [open an issue here][issue]
 [addon-alert-map-proxy]: https://github.com/andrewjswan/alert-map-proxy-addon
 [addon-doc-alert-map-proxy]: https://github.com/andrewjswan/alert-map-proxy-addon
 [alert-map-proxy-issue]: https://github.com/andrewjswan/alert-map-proxy-addon/issues
-[alert-map-proxy-version-shield]: https://img.shields.io/badge/version-v2026.10.9-blue.svg
+[alert-map-proxy-version-shield]: https://img.shields.io/badge/version-v2026.11.1-blue.svg
 [alert-map-proxy-aarch64-shield]: https://img.shields.io/badge/aarch64-yes-blue.svg
 [alert-map-proxy-amd64-shield]: https://img.shields.io/badge/amd64-yes-blue.svg
 [alert-map-proxy-armhf-shield]: https://img.shields.io/badge/armhf-no-red.svg
