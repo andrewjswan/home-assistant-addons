@@ -1,11 +1,7 @@
- - JAAM Provider: Migrate to `data_service_v1` handshake and UUID client ID⁠
+ - Add custom `ukraine.svg` and `colors.css` override support from `/config` - Add `default_view` configuration option (`JSON` or `MAP`) to control root `/` behavior - Add dedicated `/states` endpoint for full JSON state output
 
 ## What's Changed
-* DEP: Bump home-assistant/builder from 2026.06.0 to 2026.09.0 by @dependabot[bot] in https://github.com/andrewjswan/alert-map-proxy-addon/pull/1
-* JAAM Provider: Migrate to `data_service_v1` handshake and UUID client ID by @andrewjswan in https://github.com/andrewjswan/alert-map-proxy-addon/pull/2
+* Web: Add embeddable interactive SVG alert map endpoint (/map) by @andrewjswan in https://github.com/andrewjswan/alert-map-proxy-addon/pull/3
 
-## New Contributors
-* @dependabot[bot] made their first contribution in https://github.com/andrewjswan/alert-map-proxy-addon/pull/1
-* @andrewjswan made their first contribution in https://github.com/andrewjswan/alert-map-proxy-addon/pull/2
 
-**Full Changelog**: https://github.com/andrewjswan/alert-map-proxy-addon/compare/2026.10.9...2026.11.1
+**Full Changelog**: https://github.com/andrewjswan/alert-map-proxy-addon/compare/2026.11.1...2026.12.5
